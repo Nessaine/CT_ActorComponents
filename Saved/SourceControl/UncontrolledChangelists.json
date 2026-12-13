@@ -1,0 +1,21 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"E:/Unreal engine 5 projects/ActorComponentCP/Content/ThirdPerson/Blueprints/COmponents/AC_Inventory.uasset",
+				"E:/Unreal engine 5 projects/ActorComponentCP/Content/ThirdPerson/Blueprints/COmponents/AC_Timer.uasset",
+				"E:/Unreal engine 5 projects/ActorComponentCP/Content/ThirdPerson/Blueprints/COmponents/BS_InventoryItem.uasset",
+				"E:/Unreal engine 5 projects/ActorComponentCP/Content/ThirdPerson/Blueprints/INdustry/BP_Mill.uasset",
+				"E:/Unreal engine 5 projects/ActorComponentCP/Content/ThirdPerson/Blueprints/INdustry/BP_Bakery.uasset",
+				"E:/Unreal engine 5 projects/ActorComponentCP/Content/ThirdPerson/Blueprints/INdustry/BP_Sawmill.uasset",
+				"E:/Unreal engine 5 projects/ActorComponentCP/Content/ThirdPerson/Blueprints/COmponents/AC_DebugInventory.uasset",
+				"E:/Unreal engine 5 projects/ActorComponentCP/Content/ThirdPerson/Blueprints/BPI_interact.uasset",
+				"E:/Unreal engine 5 projects/ActorComponentCP/Content/__ExternalActors__/ThirdPerson/Lvl_ThirdPerson/0/F1/LXN5G4ZKYXWJD4SSSZKDIB.uasset",
+				"E:/Unreal engine 5 projects/ActorComponentCP/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset"
+			]
+		}
+	]
+}
